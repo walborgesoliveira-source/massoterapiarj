@@ -494,7 +494,7 @@ function Equipe({ t, compact }) {
           fontFamily: 'Karla', fontSize: compact ? 15 : 17, lineHeight: 1.6,
           color: t.inkSoft, margin: '20px auto 0', maxWidth: 560,
         }}>
-          Três profissionais, cada um com experiências e especialidades complementares.
+          Duas profissionais, cada uma com experiências e especialidades complementares.
           Para que o seu corpo encontre sempre o toque certo.
         </p>
       </div>
@@ -618,7 +618,7 @@ function Equipe({ t, compact }) {
         position: 'relative',
         boxShadow: `inset 0 0 0 1px ${t.line}`,
       }}>
-        <img src="imagens/equipes/Equipe MassoterapiaRJ.jpg" alt="Ellaine, Júlio César e Selma - Massoterapia RJ"
+        <img src="assets/equipe/ellaine-selma-premium.webp" alt="Ellaine e Selma - Massoterapia RJ"
           style={{
             width: '100%', height: compact ? 320 : 640, objectFit: 'cover', objectPosition: 'center 30%',
             display: 'block', filter: 'saturate(0.85) brightness(0.92)',
@@ -642,7 +642,7 @@ function Equipe({ t, compact }) {
             <div style={{
               fontFamily: 'Karla', fontSize: compact ? 12 : 14,
               color: 'rgba(240,228,208,0.75)', marginTop: 8,
-            }}>Ellaine, Júlio César e Selma · confiança, experiência e cuidado personalizado</div>
+            }}>Ellaine e Selma · confiança, experiência e cuidado personalizado</div>
           </div>
         </div>
       </div>
