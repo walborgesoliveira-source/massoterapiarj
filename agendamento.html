@@ -397,6 +397,8 @@
       font-size: 12px;
       font-weight: 800;
     }
+    .service-option .service-price { display: block; color: var(--ink); font-size: 15px; }
+    .service-option span { text-align: right; }
     .service-toggle {
       justify-self: start;
       border: 0;
@@ -1182,7 +1184,7 @@ const ESCALA_SEMANAL_OFICIAL = {
       button.type = 'button';
       button.className = 'service-option';
       button.dataset.service = service.name;
-      button.innerHTML = `<strong>${service.name}</strong><span>${service.dur || 50} min</span>`;
+      button.innerHTML = `<strong>${service.name}</strong><span><b class="service-price">R$ ${service.price}</b>${service.dur || 50} min</span>`;
       button.addEventListener('click', () => {
         serviceSelect.value = service.name;
         serviceSelect.dispatchEvent(new Event('change', { bubbles: true }));
