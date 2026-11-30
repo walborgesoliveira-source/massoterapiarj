@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f5efe7;
@@ -201,7 +201,8 @@
     }
     .main {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) 360px;
+      grid-template-columns: minmax(0, 760px);
+      justify-content: center;
       gap: 28px;
       padding-top: 54px;
       padding-bottom: 70px;
@@ -216,7 +217,8 @@
       padding: 26px 28px;
       border-bottom: 1px solid var(--line);
     }
-    .panel-header h2 {
+    .panel-header h1 {
+      font-weight: 700;
       margin-bottom: 8px;
       font-family: "Cormorant Garamond", serif;
       font-size: 38px;
@@ -556,7 +558,7 @@
       .button { width: 100%; }
       .link { width: 100%; text-align: center; }
       h1 { font-size: 42px; }
-      .panel-header h2 { font-size: 32px; }
+      .panel-header h1 { font-size: 32px; }
     }
 
     /* ── Professional availability card ── */
@@ -643,51 +645,37 @@
       color: #fff;
     }
   </style>
-</head>
+<script defer src="/language-en.js?v=booking-title"></script>
+<script defer src="/language-switch.js"></script>
+<link rel="canonical" href="https://www.massoterapiarj.com.br/agendamento.html">
+<meta property="og:title" content="Agendamento Online | Massoterapia RJ"><meta property="og:type" content="website"><meta property="og:description" content="Escolha sua sessão de massoterapia em Copacabana e agende online."><meta property="og:url" content="https://www.massoterapiarj.com.br/agendamento.html"><meta property="og:image" content="https://www.massoterapiarj.com.br/assets/hero-real.jpeg">
+<script>
+const legacyBookingRoutes = {tecnicas:'/servicos/',servicos:'/servicos/',tabela:'/servicos/#tabela',equipe:'/equipe/',espaco:'/espaco/',sobre:'/sobre/',blog:'/sobre/#blog',depoimentos:'/depoimentos/',faq:'/faq/',contato:'/contato/'};
+const legacyPage = legacyBookingRoutes[location.hash.slice(1).toLowerCase()];
+if (typeof legacyPage === 'string') { const next = new URL(legacyPage,location.origin); next.search=location.search; location.replace(next); }
+</script>
+<style>
+.booking-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(16px,calc((100% - 1120px)/2));background:var(--bg);border-bottom:1px solid var(--line)}
+.booking-head nav a{color:var(--soft);text-decoration:none;font:500 14px Karla,sans-serif}
+.booking-links{display:flex;gap:20px}
+.booking-action{background:var(--accent);color:white;text-decoration:none;border-radius:99px;padding:8px 14px}
+#booking-menu{display:none}
+@media(max-width:999px){.booking-links{display:none}.booking-head{flex-wrap:wrap;gap:6px}.booking-head .brand{margin-right:auto}#booking-menu{display:block}#booking-menu summary{cursor:pointer;list-style:none;padding:8px}.booking-head:has(details[open]){position:relative;padding-bottom:240px}#booking-menu nav{position:absolute;bottom:8px;left:16px;right:16px;display:grid;grid-template-columns:1fr 1fr}#booking-menu nav a{padding:16px}input,select,textarea{font-size:16px}}
+@media(max-width:480px){.booking-head{padding-inline:8px}.booking-head .brand-title{font-size:17px}.booking-head .brand-mark{width:32px;height:32px}.booking-action{padding:6px;font-size:12px}}
+</style></head>
 <body>
-  <div class="topbar">
-    <div class="topbar-inner">
-      <span>Av. Princesa Isabel, 323 — sala 1007 · Copacabana, Rio de Janeiro</span>
-      <span>Agendamentos enviados entram como aprovados no sistema.</span>
-    </div>
-  </div>
-
-  <header class="nav">
-    <div class="shell nav-inner">
-      <a class="brand" href="/">
-        <span class="brand-mark"><img src="assets/logo.png" alt="Massoterapia RJ"></span>
-        <span>
-          <span class="brand-title">Massoterapia RJ</span>
-          <span class="brand-sub">Copacabana</span>
-        </span>
-      </a>
-      <div class="nav-actions">
-        <a class="link" href="/">Voltar ao site</a>
-        <a class="button secondary" href="tel:+5521982033272">(21) 98203-3272</a>
-        <a class="button primary" href="https://wa.me/message/JWUUFOFDZABFB1" target="_blank" rel="noopener">WhatsApp</a>
-      </div>
-    </div>
+  <header class="booking-head">
+    <a class="brand" href="/"><span class="brand-mark"><img src="/assets/logo.png" alt=""></span><span><span class="brand-title">Massoterapia RJ</span><span class="brand-sub">Copacabana</span></span></a>
+    <nav class="booking-links" aria-label="Menu"><a href="/">Início</a><a href="/sobre/">Sobre</a><a href="/servicos/">Serviços</a><a href="/equipe/">Equipe</a><a href="/espaco/">Espaço</a><a href="/depoimentos/">Depoimentos</a><a href="/faq/">FAQ</a><a href="/contato/">Contato</a></nav>
+    <mrj-language></mrj-language>
+    <a class="booking-action" href="#scheduleForm">Agendar</a>
+    <details id="booking-menu"><summary aria-label="Menu">☰</summary><nav aria-label="Menu"><a href="/">Início</a><a href="/sobre/">Sobre</a><a href="/servicos/">Serviços</a><a href="/equipe/">Equipe</a><a href="/espaco/">Espaço</a><a href="/depoimentos/">Depoimentos</a><a href="/faq/">FAQ</a><a href="/contato/">Contato</a></nav></details>
   </header>
-
-  <section class="hero">
-    <div class="shell hero-inner">
-      <div>
-        <p class="eyebrow">Agendamento online</p>
-        <h1>Escolha sua sessão e registre seu atendimento.</h1>
-        <p>Preencha serviço, data, horário e contato. A equipe recebe o pedido como aprovado e acompanha pelo sistema.</p>
-      </div>
-      <div class="status-card">
-        <strong>Status inicial: Aprovado</strong>
-        <span>Este formulário segue o fluxo definido para integração e acompanhamento pela equipe.</span>
-      </div>
-    </div>
-  </section>
-
   <main class="shell main">
     <section class="panel">
       <div class="panel-header">
         <p class="eyebrow">Solicitação</p>
-        <h2>Dados do agendamento</h2>
+        <h1>AGENDAR AGORA</h1>
         <p>Os horários exibidos seguem a agenda base do site. O pedido entra no sistema como aprovado e pode ser acompanhado pela equipe.</p>
         <p class="page-update">Atualização: 28/05/2026 18:31</p>
       </div>
@@ -781,55 +769,11 @@
 
         <input type="hidden" name="status" value="Aprovado">
         <input type="hidden" name="profissional_solicitada" id="profissionalInput" value="">
-        <div class="side-card summary-card mobile-summary-card">
-          <h3>Resumo do agendamento</h3>
-          <p>Confira os dados principais antes de enviar.</p>
-          <div class="summary" data-summary>
-            <div><span>Serviço</span><strong>-</strong></div>
-            <div><span>Data</span><strong>-</strong></div>
-            <div><span>Horário</span><strong>-</strong></div>
-            <div><span>Término</span><strong>-</strong></div>
-            <div><span>Duração</span><strong>-</strong></div>
-            <div><span>Valor</span><strong>-</strong></div>
-            <div><span>Profissional</span><strong>A definir</strong></div>
-            <div><span>Status</span><strong>Aprovado</strong></div>
-          </div>
-        </div>
         <button class="button primary full" type="submit">Enviar pedido de agendamento</button>
         <div class="hint">Ao enviar, o pedido entra como aprovado no sistema. A equipe acompanha e pode ajustar o status se necessário.</div>
       </form>
     </section>
 
-    <aside class="side">
-      <div class="side-card summary-card">
-        <h3>Resumo</h3>
-        <p>Confira os dados principais antes de enviar.</p>
-        <div class="summary" data-summary>
-          <div><span>Serviço</span><strong>-</strong></div>
-          <div><span>Data</span><strong>-</strong></div>
-          <div><span>Horário</span><strong>-</strong></div>
-          <div><span>Término</span><strong>-</strong></div>
-          <div><span>Duração</span><strong>-</strong></div>
-          <div><span>Valor</span><strong>-</strong></div>
-          <div><span>Profissional</span><strong>A definir</strong></div>
-          <div><span>Status</span><strong>Aprovado</strong></div>
-        </div>
-      </div>
-      <div class="side-card">
-        <h3>Como funciona</h3>
-        <ul>
-          <li>Você envia o pedido pelo formulário.</li>
-          <li>O pedido entra no sistema como aprovado.</li>
-          <li>A equipe acompanha e ajusta se houver necessidade.</li>
-          <li>O fluxo será integrado ao n8n e banco PS.</li>
-        </ul>
-      </div>
-      <div class="side-card">
-        <h3>Contato rápido</h3>
-        <p>Prefere confirmar alguma dúvida antes de enviar?</p>
-        <a class="button secondary full" href="https://wa.me/message/JWUUFOFDZABFB1" target="_blank" rel="noopener">Falar no WhatsApp</a>
-      </div>
-    </aside>
   </main>
 
   <footer>

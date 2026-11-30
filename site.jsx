@@ -179,7 +179,13 @@ function SiteApp() {
     '/sobre': {
       eyebrow: 'Massoterapia RJ', title: 'Sobre nós',
       description: 'Experiência, escuta e cuidado individualizado em Copacabana.',
-      content: <Sobre t={t} compact={isMobile} />,
+      content: <>
+          <Hero t={t} compact={isMobile} heroText={heroText} />
+          <Sobre t={t} compact={isMobile} />
+          <AnimatedSection><TrustStrip t={t} compact={isMobile} /></AnimatedSection>
+          <AnimatedSection delay={0.05}><HomeOverview t={t} compact={isMobile} /></AnimatedSection>
+          <AnimatedSection delay={0.05}><Blog t={t} compact={isMobile} cardStyle={SITE_TWEAKS.cardStyle} /></AnimatedSection>
+        </>,
     },
     '/servicos': {
       eyebrow: 'Técnicas e sessões', title: 'Serviços',

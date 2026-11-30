@@ -1,0 +1,61 @@
+Olá, Ellaine! Tudo bem? 😊
+
+Segue o resumo das atualizações realizadas hoje na Massoterapia RJ:
+
+✅ ATUALIZAÇÃO DA EQUIPE NO SITE
+
+• Inclusão de Ellaine, Júlio César e Selma na seção da equipe;
+• Atualização das fotos e biografias dos três profissionais;
+• Ajustes de enquadramento e responsividade das imagens;
+• Preservação integral da identidade visual do site.
+
+✅ NOVAS SESSÕES ESPECIAIS
+
+• Massoterapia 90 minutos — R$ 420;
+• Mix de Massagens — 120 minutos — R$ 520;
+• Os dois serviços já aparecem no site e no sistema de agendamento.
+
+✅ AGENDAMENTO COM DURAÇÃO DINÂMICA
+
+O sistema agora calcula automaticamente o período completo de cada atendimento:
+
+• Serviços tradicionais: 50 minutos;
+• Massoterapia 90 minutos: 90 minutos;
+• Mix de Massagens: 120 minutos.
+
+Também foram implantadas validações para impedir conflitos de horários e evitar que uma sessão ultrapasse o final do expediente do profissional.
+
+✅ PAINEL ADMINISTRATIVO
+
+Os agendamentos agora exibem com clareza:
+
+• Horário inicial e horário final;
+• Duração da sessão;
+• Valor;
+• Serviço;
+• Cliente;
+• Profissional responsável.
+
+✅ CADASTRO E ESCALA DE JÚLIO CÉSAR
+
+Júlio César já está ativo na agenda com os seguintes horários:
+
+• Segunda-feira: 09h às 20h;
+• Terça-feira: 09h às 11h;
+• Quarta-feira: 09h às 11h;
+• Quinta-feira: 09h às 11h;
+• Sexta-feira: 09h às 20h;
+• Sábado: 09h às 18h;
+• Domingo: sem atendimento.
+
+O sistema calcula automaticamente quais serviços cabem em cada janela. Por exemplo, às terças, quartas e quintas, o Mix de Massagens de duas horas só pode começar às 09h.
+
+Júlio César também já aparece normalmente para seleção pelos clientes quando estiver escalado e disponível, seguindo as mesmas regras de bloqueio e prevenção de conflitos dos demais profissionais.
+
+✅ PUBLICAÇÃO E VALIDAÇÃO
+
+Todas as alterações já estão publicadas em produção e foram testadas em computador e celular.
+
+O site, o painel administrativo e a API estão funcionando normalmente, sem erros. As sessões de 50, 90 e 120 minutos foram validadas, assim como os limites de expediente, a escala de Júlio César e a prevenção de sobreposição de horários.
+
+Também foi criado um relatório técnico completo com as mudanças do dia, e todo o código foi salvo e enviado aos repositórios do projeto.

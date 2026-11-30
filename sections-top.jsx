@@ -51,6 +51,7 @@ function UtilityStrip({ t, compact }) {
             Av. Princesa Isabel, 323 · <span style={{ color: t.accent, fontWeight: 600 }}>Copacabana</span>
           </span>
         </span>
+        <mrj-language />
       </div>
     );
   }
@@ -78,6 +79,7 @@ function UtilityStrip({ t, compact }) {
           </span>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+          <mrj-language />
           <a href={window.MRJ_CONTACT.phoneTel} style={{
             color: 'rgba(240,228,208,0.85)', textDecoration: 'none',
             display: 'inline-flex', alignItems: 'center', gap: 6,
